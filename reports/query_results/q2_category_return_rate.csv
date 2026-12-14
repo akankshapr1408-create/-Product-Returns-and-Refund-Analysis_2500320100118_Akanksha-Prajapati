@@ -1,0 +1,6 @@
+category,total_orders,returned_orders,order_return_rate_pct,units_sold,returned_units,unit_return_rate_pct,net_sales_amount,total_refund_amount,refund_rate_pct
+Apparel,470,141,30.0,736,213,28.94,1236303.75,379503.75,30.7
+Footwear,473,127,26.85,795,192,24.15,1419983.4,342389.1,24.11
+Home & Kitchen,492,112,22.76,837,175,20.91,1342425.7,255148.65,19.01
+Electronics,448,73,16.29,711,114,16.03,1645115.15,274219.95,16.67
+Accessories,517,61,11.8,863,92,10.66,962536.9,120680.0,12.54

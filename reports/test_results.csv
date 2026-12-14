@@ -1,0 +1,7 @@
+test_id,test_name,status,details
+T01,No duplicate primary keys across dimension and fact tables,PASS,Duplicate count sum = 0
+T02,No missing required fields in fact_orders and fact_returns,PASS,"Missing cells: orders=0, returns=0"
+T03,"Valid value ranges for quantities, prices, discounts, refunds, and return days",PASS,Out-of-range cell count = 0
+T04,Python totals equal SQLite SQL totals,PASS,NetSales py=6606364.9 sql=6606364.9; Refund py=1371941.45 sql=1371941.45
+T05,Every fact row has matching dimension and parent order rows,PASS,Unmatched FK references = 0
+T06,"Orphan returns reported, partial returns and repeated returns covered",PASS,"Orphans=12 (logged=12), Partial=107, RepeatedOrders=24"

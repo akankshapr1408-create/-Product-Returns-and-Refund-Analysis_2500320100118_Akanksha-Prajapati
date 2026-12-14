@@ -1,0 +1,10 @@
+reason_id,return_reason,reason_group
+RSN01,Changed Mind,Customer Preference
+RSN02,Damaged in Transit,Logistics
+RSN03,Defective Item,Product Quality
+RSN04,Missing Parts,Product Quality
+RSN05,Not as Described,Catalog Accuracy
+RSN06,Quality Below Expectation,Product Quality
+RSN07,Unspecified,Other
+RSN08,Wrong Item Shipped,Fulfillment
+RSN09,Wrong Size,Fit & Sizing

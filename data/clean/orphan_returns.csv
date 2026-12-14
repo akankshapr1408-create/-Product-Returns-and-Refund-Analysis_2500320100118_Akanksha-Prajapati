@@ -1,0 +1,13 @@
+return_id,order_id,return_date,return_qty,refund_amount,return_reason,return_status,condition_received,issue_note
+RET00539,ORD99001,2024-10-23,1,1491.76,Changed Mind,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00540,ORD99002,2024-03-16,1,1068.93,Changed Mind,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00541,ORD99003,2024-11-20,1,1739.47,Damaged in Transit,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00542,ORD99004,2024-10-10,1,1488.78,Changed Mind,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00543,ORD99005,2024-03-11,1,774.09,Wrong Size,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00544,ORD99006,2024-04-16,1,711.21,Damaged in Transit,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00545,ORD99007,2024-11-14,1,1843.9,Changed Mind,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00546,ORD99008,2024-08-17,1,1754.21,Defective Item,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00547,ORD99009,2024-03-14,1,630.85,Wrong Size,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00548,ORD99010,2024-08-14,1,1964.67,Defective Item,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00549,ORD99011,2024-09-07,1,1909.45,Wrong Size,Pending Audit,Opened - Good,Return without matching order_id in fact_orders
+RET00550,ORD99012,2024-10-12,1,1915.77,Changed Mind,Pending Audit,Opened - Good,Return without matching order_id in fact_orders

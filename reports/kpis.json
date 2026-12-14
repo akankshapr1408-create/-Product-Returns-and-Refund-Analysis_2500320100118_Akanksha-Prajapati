@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "total_orders": 2400,
+    "returned_orders": 514,
+    "total_return_events": 538,
+    "units_sold": 3942,
+    "returned_units": 786,
+    "order_return_rate_pct": 21.42,
+    "unit_return_rate_pct": 19.94,
+    "gross_sales_amount": 7107208.0,
+    "net_sales_amount": 6606364.9,
+    "total_refund_amount": 1371941.45,
+    "net_revenue_after_refunds": 5234423.45,
+    "refund_rate_pct": 20.77,
+    "avg_days_to_return": 12.69,
+    "full_return_events": 431,
+    "partial_return_events": 107,
+    "repeated_return_orders": 24,
+    "orphan_return_rows": 12
+  },
+  "monthly_trend": [
+    {
+      "year": 2024,
+      "month": 1,
+      "month_name": "Jan",
+      "total_orders": 152,
+      "returned_orders": 34,
+      "net_sales": 455982.55,
+      "total_refund": 78938.3,
+      "order_return_rate_pct": 22.37,
+      "refund_rate_pct": 17.31
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "month_name": "Feb",
+      "total_orders": 148,
+      "returned_orders": 32,
+      "net_sales": 421364.05,
+      "total_refund": 90663.25,
+      "order_return_rate_pct": 21.62,
+      "refund_rate_pct": 21.52
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "month_name": "Mar",
+      "total_orders": 182,
+      "returned_orders": 41,
+      "net_sales": 471511.65,
+      "total_refund": 100383.35,
+      "order_return_rate_pct": 22.53,
+      "refund_rate_pct": 21.29
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "month_name": "Apr",
+      "total_orders": 161,
+      "returned_orders": 34,
+      "net_sales": 461595.55,
+      "total_refund": 110371.95,
+      "order_return_rate_pct": 21.12,
+      "refund_rate_pct": 23.91
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "month_name": "May",
+      "total_orders": 171,
+      "returned_orders": 34,
+      "net_sales": 441777.6,
+      "total_refund": 83227.25,
+      "order_return_rate_pct": 19.88,
+      "refund_rate_pct": 18.84
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "month_name": "Jun",
+      "total_orders": 163,
+      "returned_orders": 38,
+      "net_sales": 531357.1,
+      "total_refund": 124663.35,
+      "order_return_rate_pct": 23.31,
+      "refund_rate_pct": 23.46
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "month_name": "Jul",
+      "total_orders": 182,
+      "returned_orders": 34,
+      "net_sales": 547558.1,
+      "total_refund": 112653.15,
+      "order_return_rate_pct": 18.68,
+      "refund_rate_pct": 20.57
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "month_name": "Aug",
+      "total_orders": 214,
+      "returned_orders": 49,
+      "net_sales": 560135.75,
+      "total_refund": 117294.5,
+      "order_return_rate_pct": 22.9,
+      "refund_rate_pct": 20.94
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "month_name": "Sep",
+      "total_orders": 201,
+      "returned_orders": 39,
+      "net_sales": 531040.65,
+      "total_refund": 106550.0,
+      "order_return_rate_pct": 19.4,
+      "refund_rate_pct": 20.06
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "month_name": "Oct",
+      "total_orders": 278,
+      "returned_orders": 70,
+      "net_sales": 719596.3,
+      "total_refund": 189166.95,
+      "order_return_rate_pct": 25.18,
+      "refund_rate_pct": 26.29
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "month_name": "Nov",
+      "total_orders": 298,
+      "returned_orders": 56,
+      "net_sales": 809577.65,
+      "total_refund": 144766.55,
+      "order_return_rate_pct": 18.79,
+      "refund_rate_pct": 17.88
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "month_name": "Dec",
+      "total_orders": 250,
+      "returned_orders": 53,
+      "net_sales": 654867.95,
+      "total_refund": 113262.85,
+      "order_return_rate_pct": 21.2,
+      "refund_rate_pct": 17.3
+    }
+  ],
+  "by_region": [
+    {
+      "region": "West",
+      "total_orders": 687,
+      "returned_orders": 159,
+      "units_sold": 1136,
+      "returned_units": 246,
+      "net_sales": 1868874.75,
+      "total_refund": 453477.5,
+      "order_return_rate_pct": 23.14,
+      "refund_rate_pct": 24.26
+    },
+    {
+      "region": "South",
+      "total_orders": 628,
+      "returned_orders": 133,
+      "units_sold": 1007,
+      "returned_units": 199,
+      "net_sales": 1754202.2,
+      "total_refund": 367771.35,
+      "order_return_rate_pct": 21.18,
+      "refund_rate_pct": 20.97
+    },
+    {
+      "region": "East",
+      "total_orders": 550,
+      "returned_orders": 127,
+      "units_sold": 920,
+      "returned_units": 188,
+      "net_sales": 1545441.2,
+      "total_refund": 293984.95,
+      "order_return_rate_pct": 23.09,
+      "refund_rate_pct": 19.02
+    },
+    {
+      "region": "North",
+      "total_orders": 535,
+      "returned_orders": 95,
+      "units_sold": 879,
+      "returned_units": 153,
+      "net_sales": 1437846.75,
+      "total_refund": 256707.65,
+      "order_return_rate_pct": 17.76,
+      "refund_rate_pct": 17.85
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Apparel",
+      "total_orders": 470,
+      "returned_orders": 141,
+      "units_sold": 736,
+      "returned_units": 213,
+      "net_sales": 1236303.75,
+      "total_refund": 379503.75,
+      "unit_return_rate_pct": 28.94,
+      "order_return_rate_pct": 30.0,
+      "refund_rate_pct": 30.7
+    },
+    {
+      "category": "Footwear",
+      "total_orders": 473,
+      "returned_orders": 127,
+      "units_sold": 795,
+      "returned_units": 192,
+      "net_sales": 1419983.4,
+      "total_refund": 342389.1,
+      "unit_return_rate_pct": 24.15,
+      "order_return_rate_pct": 26.85,
+      "refund_rate_pct": 24.11
+    },
+    {
+      "category": "Home & Kitchen",
+      "total_orders": 492,
+      "returned_orders": 112,
+      "units_sold": 837,
+      "returned_units": 175,
+      "net_sales": 1342425.7,
+      "total_refund": 255148.65,
+      "unit_return_rate_pct": 20.91,
+      "order_return_rate_pct": 22.76,
+      "refund_rate_pct": 19.01
+    },
+    {
+      "category": "Electronics",
+      "total_orders": 448,
+      "returned_orders": 73,
+      "units_sold": 711,
+      "returned_units": 114,
+      "net_sales": 1645115.15,
+      "total_refund": 274219.95,
+      "unit_return_rate_pct": 16.03,
+      "order_return_rate_pct": 16.29,
+      "refund_rate_pct": 16.67
+    },
+    {
+      "category": "Accessories",
+      "total_orders": 517,
+      "returned_orders": 61,
+      "units_sold": 863,
+      "returned_units": 92,
+      "net_sales": 962536.9,
+      "total_refund": 120680.0,
+      "unit_return_rate_pct": 10.66,
+      "order_return_rate_pct": 11.8,
+      "refund_rate_pct": 12.54
+    }
+  ],
+  "top_5_reasons": [
+    {
+      "return_reason": "Wrong Size",
+      "reason_group": "Fit & Sizing",
+      "return_count": 130,
+      "returned_units": 196,
+      "total_refund": 368180.9,
+      "refund_share_pct": 26.84
+    },
+    {
+      "return_reason": "Damaged in Transit",
+      "reason_group": "Logistics",
+      "return_count": 80,
+      "returned_units": 121,
+      "total_refund": 224108.0,
+      "refund_share_pct": 16.34
+    },
+    {
+      "return_reason": "Changed Mind",
+      "reason_group": "Customer Preference",
+      "return_count": 80,
+      "returned_units": 111,
+      "total_refund": 173532.6,
+      "refund_share_pct": 12.65
+    },
+    {
+      "return_reason": "Not as Described",
+      "reason_group": "Catalog Accuracy",
+      "return_count": 64,
+      "returned_units": 84,
+      "total_refund": 134528.2,
+      "refund_share_pct": 9.81
+    },
+    {
+      "return_reason": "Defective Item",
+      "reason_group": "Product Quality",
+      "return_count": 63,
+      "returned_units": 94,
+      "total_refund": 170335.25,
+      "refund_share_pct": 12.42
+    }
+  ],
+  "top_5_high_return_products": [
+    {
+      "product_id": "P015",
+      "product_name": "Tailored Formal Blazer",
+      "category": "Apparel",
+      "units_sold": 81,
+      "returned_units": 32,
+      "unit_return_rate_pct": 39.51,
+      "total_refund": 120169.95
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Slim Fit Cotton Shirt",
+      "category": "Apparel",
+      "units_sold": 96,
+      "returned_units": 36,
+      "unit_return_rate_pct": 37.5,
+      "total_refund": 39387.15
+    },
+    {
+      "product_id": "P027",
+      "product_name": "Ceramic Coffee Mug Set",
+      "category": "Home & Kitchen",
+      "units_sold": 91,
+      "returned_units": 34,
+      "unit_return_rate_pct": 37.36,
+      "total_refund": 22298.1
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Floral Summer Dress",
+      "category": "Apparel",
+      "units_sold": 86,
+      "returned_units": 30,
+      "unit_return_rate_pct": 34.88,
+      "total_refund": 59153.1
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Canvas Everyday Sneakers",
+      "category": "Footwear",
+      "units_sold": 102,
+      "returned_units": 34,
+      "unit_return_rate_pct": 33.33,
+      "total_refund": 51487.8
+    }
+  ],
+  "by_discount_band": [
+    {
+      "discount_band": "High Discount (15%+)",
+      "total_orders": 592,
+      "returned_orders": 159,
+      "net_sales": 1416208.1,
+      "total_refund": 354573.9,
+      "order_return_rate_pct": 26.86,
+      "refund_rate_pct": 25.04
+    },
+    {
+      "discount_band": "Low Discount (1%-10%)",
+      "total_orders": 866,
+      "returned_orders": 153,
+      "net_sales": 2446812.8,
+      "total_refund": 445744.95,
+      "order_return_rate_pct": 17.67,
+      "refund_rate_pct": 18.22
+    },
+    {
+      "discount_band": "No Discount (0%)",
+      "total_orders": 942,
+      "returned_orders": 202,
+      "net_sales": 2743344.0,
+      "total_refund": 571622.6,
+      "order_return_rate_pct": 21.44,
+      "refund_rate_pct": 20.84
+    }
+  ]
+}

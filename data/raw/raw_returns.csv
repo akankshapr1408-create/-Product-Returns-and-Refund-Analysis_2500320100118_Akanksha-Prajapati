@@ -1,0 +1,561 @@
+return_id,order_id,return_date,return_qty,refund_amount,return_reason,return_status,condition_received
+RET00001,ORD00003,2024-08-31,1,1299.0,Wrong Item Shipped,Refunded,
+RET00002,ORD00013,2024-08-26,1,1199.0,Defective Item,Refunded,Damaged
+RET00003,ORD00014,2024-09-29,1,4499.1,Changed Mind,Refunded,Opened - Good
+RET00004,ORD00016,2024-04-05,1,474.05, quality below expectation ,REFUNDED ,Unopened
+RET00005,ORD00020,2024-01-11,1,2699.0,Wrong Size,Refunded,Opened - Good
+RET00006,ORD00027,2024-04-04,2,7818.3,Damaged in Transit,Refunded,Damaged
+RET00007,ORD00031,2024-12-10,2,4248.3,Wrong Item Shipped,Approved,Unopened
+RET00008,ORD00034,2024-03-16,3,3897.0,Changed Mind,In Inspection,Damaged
+RET00009,ORD00039,2024-10-24,1,854.05,Damaged in Transit,Refunded,Damaged
+RET00010,ORD00041,2024-03-12,1,1709.1,Quality Below Expectation,Refunded,Defective
+RET00011,ORD00042,2025-01-06,2,3038.4,Wrong Size,Approved,Unopened
+RET00012,ORD00045,2024-04-28,1,3239.1,Wrong Item Shipped,Refunded,Damaged
+RET00013,ORD00046,2024-06-22,1,1139.05,Defective Item,Refunded,Opened - Good
+RET00014,ORD00047,2024-04-19,3,2097.0,Wrong Size,Approved,Opened - Good
+RET00015,ORD00048,2024-01-19,1,3499.0,Not as Described,Refunded,Unopened
+RET00016,ORD00049,2024-06-16,1,1799.0,Changed Mind,Refunded,Opened - Good
+RET00017,ORD00050,2024-09-19,1,799.0,Changed Mind,Refunded,Damaged
+RET00018,ORD00052,2024-11-18,1,899.0,Defective Item,Refunded,Defective
+RET00019,ORD00056,2024-08-28,2,3038.1,Damaged in Transit,Refunded,Defective
+RET00020,ORD00058,2024-04-21,1,1869.15,Defective Item,In Inspection,Defective
+RET00021,ORD00059,2024-12-30,5,3117.6,Damaged in Transit,Refunded,Opened - Good
+RET00022,ORD00061,2024-09-12,1,2199.0,Defective Item,Refunded,Unopened
+RET00023,ORD00062,2024-12-17,1,2799.2, defective item ,REFUNDED ,Damaged
+RET00024,ORD00064,2024-11-08,1,1699.0,Wrong Size,Refunded,Damaged
+RET00025,ORD00065,2024-07-12,2,1598.0,Not as Described,Refunded,Unopened
+RET00026,ORD00067,2024-02-17,1,1519.05,,Refunded,Opened - Good
+RET00027,ORD00068,2024-09-20,1,809.1,Not as Described,Refunded,Unopened
+RET00028,ORD00069,2024-04-29,2,2038.3, not as described ,APPROVED ,Damaged
+RET00029,ORD00071,2024-03-27,1,4599.0, wrong item shipped ,APPROVED ,Damaged
+RET00030,ORD00073,2024-02-16,1,499.0,Not as Described,Refunded,Unopened
+RET00031,ORD00075,2024-10-17,1,2299.0,Wrong Item Shipped,Refunded,Opened - Good
+RET00032,ORD00077,2024-12-25,1,2899.0,Wrong Size,Refunded,Unopened
+RET00033,ORD00080,2024-06-21,1,1519.05,Wrong Item Shipped,Refunded,Opened - Good
+RET00034,ORD00086,2024-11-22,1,2399.2,Defective Item,Refunded,Opened - Good
+RET00035,ORD00087,03/05/2024,2,3958.2,Wrong Size,Refunded,Damaged
+RET00036,ORD00095,2025-01-20,1,1999.2,Defective Item,Refunded,Opened - Good
+RET00037,ORD00098,2024-07-23,1,1979.1,Wrong Size,In Inspection,Damaged
+RET00038,ORD00101,2024-08-13,3,4797.0,Quality Below Expectation,Refunded,Opened - Good
+RET00039,ORD00106,2024-01-17,1,1899.0,Not as Described,Approved,Opened - Good
+RET00040,ORD00112,2024-11-19,1,1899.05,Not as Described,Refunded,Damaged
+RET00041,ORD00125,2024-11-20,3,3597.0,Defective Item,Refunded,Opened - Good
+RET00042,ORD00130,2024-05-22,1,679.15,Defective Item,Refunded,Opened - Good
+RET00043,ORD00131,02/10/2024,1,1199.0,Wrong Size,Refunded,Unopened
+RET00044,ORD00140,2024-11-13,2,2038.3,Quality Below Expectation,Refunded,Unopened
+RET00045,ORD00141,2024-04-12,1,-899.0,Changed Mind,Approved,Unopened
+RET00046,ORD00160,2024-12-28,1,1614.15,Wrong Size,Refunded,Opened - Good
+RET00047,ORD00162,2024-11-26,1,1399.0,Wrong Size,Refunded,Unopened
+RET00048,ORD00164,2024-06-15,1,899.0,Defective Item,Refunded,
+RET00049,ORD00175,2024-06-14,1,4599.0,Damaged in Transit,Refunded,Opened - Good
+RET00050,ORD00186,2024-06-02,1,1799.0,Quality Below Expectation,Approved,Damaged
+RET00051,ORD00189,2024-12-29,1,1699.15,Not as Described,Refunded,Opened - Good
+RET00052,ORD00197,2024-12-15,1,5997.5,Wrong Size,Approved,Opened - Good
+RET00053,ORD00205,2024-09-07,1,1399.0,Wrong Size,Refunded,Damaged
+RET00054,ORD00215,2024-11-19,1,2299.0,Quality Below Expectation,Refunded,Unopened
+RET00055,ORD00216,2024-05-09,1,3599.0,Wrong Size,Refunded,Opened - Good
+RET00056,ORD00218,2024-12-07,1,2699.1,Not as Described,Refunded,Defective
+RET00057,ORD00219,2024-04-09,2,6648.1,Defective Item,Refunded,Opened - Good
+RET00058,ORD00223,2024-11-25,1,1869.15,Changed Mind,Refunded,Damaged
+RET00059,ORD00232,2024-02-29,1,699.0,Quality Below Expectation,Refunded,Damaged
+RET00060,ORD00233,2024-06-08,1,1979.1,Not as Described,Approved,Opened - Good
+RET00061,ORD00235,2024-12-04,1,1799.0,Wrong Item Shipped,Refunded,Defective
+RET00062,ORD00249,2024-06-11,2,4998.0,Defective Item,Refunded,Opened - Good
+RET00063,ORD00261,2024-09-12,1,3999.0,Defective Item,Refunded,Opened - Good
+RET00064,ORD00264,2024-11-08,2,9998.0,Damaged in Transit,Refunded,Opened - Good
+RET00065,ORD00268,2024-10-30,2,1918.4,Damaged in Transit,Refunded,Damaged
+RET00066,ORD00271,2024-08-20,3,4797.0,Wrong Item Shipped,Refunded,Damaged
+RET00067,ORD00272,2024-12-07,3,2997.0,Quality Below Expectation,Refunded,Opened - Good
+RET00068,ORD00274,2024-09-20,1,1104.15,Not as Described,Refunded,Opened - Good
+RET00069,ORD00279,2024-11-30,1,559.2,Quality Below Expectation,Refunded,Opened - Good
+RET00070,ORD00282,2024-04-24,2,948.1,Damaged in Transit,Refunded,Unopened
+RET00071,ORD00287,2024-03-06,1,1599.0,Changed Mind,Refunded,
+RET00072,ORD00292,2024-08-22,2,4598.0,Quality Below Expectation,Refunded,Defective
+RET00073,ORD00293,2024-07-26,2,3998.0,Quality Below Expectation,Refunded,Opened - Good
+RET00074,ORD00295,2024-05-21,1,381.65, changed mind ,APPROVED ,Unopened
+RET00075,ORD00298,2024-09-22,2,1528.3,Not as Described,Refunded,Damaged
+RET00076,ORD00309,2024-11-06,4,5396.4,Defective Item,Refunded,Defective
+RET00077,ORD00314,2024-04-18,1,1199.0,Changed Mind,Refunded,Opened - Good
+RET00078,ORD00315,2024-04-05,1,2299.0,Wrong Item Shipped,Refunded,Defective
+RET00079,ORD00320,2024-08-28,2,2398.0,Damaged in Transit,Refunded,Unopened
+RET00080,ORD00321,2024-11-05,1,799.0,Quality Below Expectation,Refunded,Defective
+RET00081,ORD00325,2024-12-01,1,4139.1, defective item ,APPROVED ,Unopened
+RET00082,ORD00327,2024-08-18,3,2097.0,Wrong Item Shipped,Refunded,Damaged
+RET00083,ORD00332,2024-07-12,1,2899.0,Damaged in Transit,Approved,Unopened
+RET00084,ORD00335,2024-12-16,1,6498.0,Changed Mind,Refunded,Unopened
+RET00085,ORD00342,2024-11-11,1,594.15,Changed Mind,Refunded,Unopened
+RET00086,ORD00350,2024-11-06,1,1119.2,Wrong Size,Approved,Defective
+RET00087,ORD00352,2024-12-09,1,1724.25,Wrong Item Shipped,Refunded,Unopened
+RET00088,ORD00355,2024-04-22,3,4317.3,Changed Mind,Refunded,Damaged
+RET00089,ORD00361,2024-03-12,1,1599.0,Wrong Size,Refunded,Damaged
+RET00090,ORD00365,2024-10-11,4,3999.0,Wrong Size,Refunded,Damaged
+RET00091,ORD00374,2024-10-06,1,1359.15,Wrong Size,Approved,Defective
+RET00092,ORD00376,2024-09-08,3,6597.0,Wrong Item Shipped,Refunded,Damaged
+RET00093,ORD00377,2024-06-12,1,699.0,Defective Item,Refunded,Damaged
+RET00094,ORD00380,2024-02-11,1,474.05,Changed Mind,Refunded,Opened - Good
+RET00095,ORD00382,2024-06-25,1,3599.0,Changed Mind,Refunded,Damaged
+RET00096,ORD00385,2024-04-03,3,3297.0,Damaged in Transit,Refunded,Defective
+RET00097,ORD00391,2024-10-27,2,-3228.1,Wrong Size,Refunded,Damaged
+RET00098,ORD00400,2024/12/22,1,1444.15,Wrong Size,Approved,Opened - Good
+RET00099,ORD00406,2024-08-17,1,2184.05,Changed Mind,Refunded,Opened - Good
+RET00100,ORD00412,2024-11-30,1,1804.05, wrong size ,REFUNDED ,Opened - Good
+RET00101,ORD00425,2024-08-03,1,1499.0,,Refunded,Defective
+RET00102,ORD00428,2024-10-23,1,1019.15,Damaged in Transit,In Inspection,Opened - Good
+RET00103,ORD00429,2025-01-02,1,449.1,Not as Described,Refunded,Opened - Good
+RET00104,ORD00430,2024-04-10,1,3799.05,Quality Below Expectation,Refunded,Opened - Good
+RET00105,ORD00437,11-Oct-2024,1,879.2, damaged in transit ,REFUNDED ,Opened - Good
+RET00106,ORD00443,2024-02-04,1,2199.0,Wrong Item Shipped,Refunded,Unopened
+RET00107,ORD00445,2024-06-19,4,5756.4,Damaged in Transit,Refunded,Unopened
+RET00108,ORD00448,2024-09-08,1,1699.0,Quality Below Expectation,Approved,Defective
+RET00109,ORD00452,2024-11-17,2,3398.3,Changed Mind,Refunded,Opened - Good
+RET00110,ORD00454,2024-11-14,2,3038.1,,In Inspection,Unopened
+RET00111,ORD00456,2024-08-29,1,1804.05,Changed Mind,In Inspection,Defective
+RET00112,ORD00457,2024/02/29,1,1169.1,Changed Mind,Refunded,Defective
+RET00113,ORD00465,2024-12-07,1,3149.1,Changed Mind,Approved,Unopened
+RET00114,ORD00466,2024-07-01,1,1299.0,Defective Item,Refunded,
+RET00115,ORD00479,2024-08-27,1,719.1,Not as Described,Approved,Damaged
+RET00116,ORD00485,2024-12-22,1,2549.15, not as described ,REFUNDED ,Defective
+RET00117,ORD00493,2024-11-30,3,699.0,Missing Parts,Refunded,Opened - Good
+RET00118,ORD00494,2024-04-03,3,9717.3,Changed Mind,Refunded,Unopened
+RET00119,ORD00499,2024-07-06,1,1399.0,Changed Mind,Refunded,Unopened
+RET00120,ORD00503,2024-09-28,2,2878.2,Damaged in Transit,Approved,Opened - Good
+RET00121,ORD00504,2024-02-20,3,14997.0,Damaged in Transit,Approved,Damaged
+RET00122,ORD00507,2024-11-28,3,4857.3,Defective Item,Refunded,Unopened
+RET00123,ORD00512,2024-08-08,2,1278.4,Wrong Size,Approved,Damaged
+RET00124,ORD00514,2024-02-02,1,1804.05,Changed Mind,In Inspection,Opened - Good
+RET00125,ORD00516,2024-12-25,2,2198.0,Missing Parts,Refunded,Opened - Good
+RET00126,ORD00518,2024-04-11,1,1599.0,Damaged in Transit,Approved,Opened - Good
+RET00127,ORD00521,2024-02-26,1,2069.1,Damaged in Transit,Refunded,Defective
+RET00128,ORD00523,2024-12-06,5,2697.3,Damaged in Transit,Refunded,Opened - Good
+RET00129,ORD00526,2024-05-02,1,4999.0,Damaged in Transit,Refunded,Opened - Good
+RET00130,ORD00540,2024-04-17,1,1079.1,Wrong Size,Refunded,Damaged
+RET00131,ORD00543,2024-03-22,1,1699.0,Wrong Size,Refunded,Unopened
+RET00132,ORD00549,2024-10-23,2,7495.0,Quality Below Expectation,Refunded,Unopened
+RET00133,ORD00556,2024-12-21,1,1274.15,Not as Described,Refunded,Opened - Good
+RET00134,ORD00557,2024-09-13,1,3599.1,Wrong Size,Refunded,Unopened
+RET00135,ORD00558,2024-06-25,1,2199.0,Wrong Size,Refunded,Opened - Good
+RET00136,ORD00560,2024-11-24,1,1649.25,Quality Below Expectation,Refunded,Damaged
+RET00137,ORD00562,2024-11-30,1,3599.0,Quality Below Expectation,Refunded,Damaged
+RET00138,ORD00565,2024-01-21,1,594.15,,Refunded,Opened - Good
+RET00139,ORD00572,2024-05-21,1,759.05,Quality Below Expectation,Refunded,Unopened
+RET00140,ORD00574,2024-10-29,1,3324.05,Damaged in Transit,Refunded,Defective
+RET00141,ORD00584,15/11/2024,1,1049.25,Wrong Size,Refunded,Damaged
+RET00142,ORD00587,2024-12-01,1,1169.1,Not as Described,Refunded,Defective
+RET00143,ORD00596,2024-10-24,1,1439.1,Wrong Size,Refunded,Damaged
+RET00144,ORD00606,2024-10-04,1,719.1,Defective Item,Refunded,
+RET00145,ORD00615,2024-07-16,1,559.2,Wrong Size,Approved,Defective
+RET00146,ORD00616,2024-01-20,1,1599.0,Not as Described,Refunded,Unopened
+RET00147,ORD00618,2024-09-01,1,4999.0,Damaged in Transit,Refunded,Opened - Good
+RET00148,ORD00620,2024-09-04,1,2124.15,Defective Item,Refunded,Defective
+RET00149,ORD00624,2024-03-23,1,-1899.05,Not as Described,Refunded,Unopened
+RET00150,ORD00629,2024-08-20,1,1599.0,Wrong Item Shipped,Refunded,Unopened
+RET00151,ORD00631,2024-08-30,1,1199.0,Defective Item,Refunded,Unopened
+RET00152,ORD00636,2024-11-02,2,678.3,Wrong Item Shipped,Refunded,Damaged
+RET00153,ORD00646,2025-01-14,1,1169.1,Damaged in Transit,Refunded,Opened - Good
+RET00154,ORD00654,2024-12-09,1,1759.2,Defective Item,Approved,Damaged
+RET00155,ORD00656,2024-12-30,2,2878.2,Quality Below Expectation,Approved,Opened - Good
+RET00156,ORD00659,2024-11-05,1,2294.15,Changed Mind,Refunded,Opened - Good
+RET00157,ORD00660,2024-03-14,1,1199.0,Not as Described,Refunded,Opened - Good
+RET00158,ORD00667,2024-12-20,1,559.2,Changed Mind,Refunded,Damaged
+RET00159,ORD00671,2024-02-22,1,1519.05,Wrong Size,In Inspection,Unopened
+RET00160,ORD00677,2024-02-12,1,699.0,Defective Item,Refunded,Damaged
+RET00161,ORD00679,2024-11-17,1,-1199.25,Missing Parts,Refunded,Opened - Good
+RET00162,ORD00702,2024-10-10,1,2024.25,Quality Below Expectation,Refunded,Opened - Good
+RET00163,ORD00708,11/11/2024,1,959.2,Defective Item,Refunded,Defective
+RET00164,ORD00719,2024-05-22,1,1599.0,Changed Mind,Refunded,Opened - Good
+RET00165,ORD00722,2024-02-24,4,5096.6,Quality Below Expectation,Refunded,Opened - Good
+RET00166,ORD00726,2024-03-11,1,1274.15,Damaged in Transit,Approved,Opened - Good
+RET00167,ORD00728,2024-09-06,1,4999.0,Damaged in Transit,Refunded,Damaged
+RET00168,ORD00733,2024-06-15,2,1798.0,Defective Item,Refunded,Damaged
+RET00169,ORD00739,2024-04-28,1,1699.0,Changed Mind,Refunded,Unopened
+RET00170,ORD00740,2024-04-11,3,5607.45,Wrong Size,Refunded,
+RET00171,ORD00746,2024-01-24,1,1104.15,Not as Described,Approved,Damaged
+RET00172,ORD00747,2024-03-18,1,4499.1,Changed Mind,Approved,Unopened
+RET00173,ORD00756,2024-05-18,1,3599.0,Wrong Size,In Inspection,Damaged
+RET00174,ORD00757,2024-07-19,4,7996.8,Defective Item,Approved,Opened - Good
+RET00175,ORD00760,2024-07-09,3,-5397.0,Not as Described,In Inspection,Opened - Good
+RET00176,ORD00767,26/08/2024,1,1189.15,Wrong Size,Refunded,Opened - Good
+RET00177,ORD00769,2024-08-11,2,7198.0,Quality Below Expectation,Refunded,Opened - Good
+RET00178,ORD00775,2024-11-21,1,1279.2,Changed Mind,Refunded,Damaged
+RET00179,ORD00777,2024-07-11,1,664.05, damaged in transit ,REFUNDED ,Opened - Good
+RET00180,ORD00788,2024-01-31,1,2199.0,Wrong Size,Approved,Opened - Good
+RET00181,ORD00795,2024-09-29,3,2277.15,Quality Below Expectation,Refunded,
+RET00182,ORD00796,2024-06-12,2,2398.0,Wrong Size,Refunded,Defective
+RET00183,ORD00797,2024-04-30,1,1799.0,Defective Item,Refunded,Damaged
+RET00184,ORD00798,2024-12-04,2,2548.3,Changed Mind,Approved,Opened - Good
+RET00185,ORD00800,2024-03-08,1,1079.1,Wrong Size,Refunded,Defective
+RET00186,ORD00804,2024-10-16,3,4587.45, damaged in transit ,REFUNDED ,Unopened
+RET00187,ORD00807,2024-09-13,1,1399.0,Quality Below Expectation,Refunded,Opened - Good
+RET00188,ORD00810,2024-10-28,1,1259.1,Wrong Size,In Inspection,Opened - Good
+RET00189,ORD00813,2024-11-12,1,1199.2,Missing Parts,Refunded,Unopened
+RET00190,ORD00818,2024-08-28,3,4842.15,Wrong Size,Approved,Unopened
+RET00191,ORD00827,2024-09-01,1,879.2, defective item ,REFUNDED ,Opened - Good
+RET00192,ORD00832,2025-01-11,1,1359.15,Changed Mind,Refunded,Opened - Good
+RET00193,ORD00834,2024-10-31,1,3199.2,Wrong Size,Refunded,Opened - Good
+RET00194,ORD00835,2024-03-10,1,1199.0,Defective Item,Refunded,Damaged
+RET00195,ORD00836,2024-07-07,2,3958.2,Wrong Size,Refunded,Defective
+RET00196,ORD00837,2024-04-28,1,3999.0,Wrong Size,Refunded,Defective
+RET00197,ORD00841,2024-11-22,1,2699.0,Wrong Size,Refunded,Damaged
+RET00198,ORD00844,2024-11-20,5,4272.75,Wrong Size,Refunded,Opened - Good
+RET00199,ORD00847,2024-06-09,1,2294.15,Wrong Size,Refunded,Opened - Good
+RET00200,ORD00850,2024-07-12,1,2249.1,Damaged in Transit,Refunded,Opened - Good
+RET00201,ORD00852,2024-09-19,2,4398.0,,Refunded,Defective
+RET00202,ORD00869,2024-09-24,2,3598.0,Changed Mind,Refunded,Defective
+RET00203,ORD00872,2024-06-22,2,7998.0,Wrong Size,In Inspection,Opened - Good
+RET00204,ORD00873,2024-02-14,2,2038.3,Damaged in Transit,Refunded,Unopened
+RET00205,ORD00876,2024-10-09,1,1614.15,Quality Below Expectation,In Inspection,Opened - Good
+RET00206,ORD00877,2024-10-25,2,2998.0,Wrong Size,Refunded,Unopened
+RET00207,ORD00878,2024-05-31,1,2429.1,Changed Mind,Refunded,Defective
+RET00208,ORD00880,2024-03-17,1,899.0,Not as Described,Refunded,Defective
+RET00209,ORD00889,2024-07-22,1,1299.0,Changed Mind,Approved,Unopened
+RET00210,ORD00893,2024-02-17,3,2697.0,Changed Mind,Refunded,
+RET00211,ORD00898,27/10/2024,1,474.05,Wrong Item Shipped,Refunded,Unopened
+RET00212,ORD00902,2024-01-22,1,899.0,Not as Described,Refunded,Opened - Good
+RET00213,ORD00904,2024-06-03,2,2798.0,,REFUNDED ,Defective
+RET00214,ORD00907,2024-07-06,1,1079.1,Not as Described,Refunded,Opened - Good
+RET00215,ORD00910,2024-09-18,2,1278.4,Not as Described,Refunded,Defective
+RET00216,ORD00911,2024-05-08,2,2038.3,Wrong Size,Refunded,Unopened
+RET00217,ORD00918,2024-04-26,1,1599.0,Wrong Size,Refunded,Unopened
+RET00218,ORD00923,2024-12-24,2,2208.3,Damaged in Transit,Approved,Damaged
+RET00219,ORD00924,2024-05-21,2,1188.3,Wrong Item Shipped,Refunded,Opened - Good
+RET00220,ORD00935,2024-07-03,1,2699.0,Quality Below Expectation,Refunded,Opened - Good
+RET00221,ORD00938,2024-12-16,2,6998.0,Wrong Item Shipped,Refunded,Unopened
+RET00222,ORD00939,2024-11-11,3,3837.6, changed mind ,REFUNDED ,Opened - Good
+RET00223,ORD00941,05/11/2024,2,1868.3,Defective Item,Refunded,
+RET00224,ORD00944,08/02/2024,1,1329.05,Wrong Size,Refunded,
+RET00225,ORD00951,16-Nov-2024,1,2999.0,,Refunded,Damaged
+RET00226,ORD00959,2024-06-19,1,2399.2, damaged in transit ,REFUNDED ,Opened - Good
+RET00227,ORD00961,2024-03-08,2,3598.0,Wrong Item Shipped,Refunded,Unopened
+RET00228,ORD00962,2024-03-28,1,2294.15,Damaged in Transit,Refunded,Defective
+RET00229,ORD00964,2024-06-30,1,2199.0,Wrong Size,Approved,Damaged
+RET00230,ORD00970,2024-08-09,3,2877.6,Wrong Size,Refunded,Damaged
+RET00231,ORD00975,2024-02-03,4,8356.2,Wrong Size,Refunded,Opened - Good
+RET00232,ORD00979,2024-12-01,1,1279.2,Damaged in Transit,Refunded,Damaged
+RET00233,ORD00981,06/01/2025,1,1359.15, defective item ,REFUNDED ,Unopened
+RET00234,ORD00997,2024-05-10,3,1197.6, not as described ,REFUNDED ,Damaged
+RET00235,ORD00999,2024-06-28,1,2199.0,Changed Mind,Refunded,Defective
+RET00236,ORD01011,2024-12-20,1,2199.0,Damaged in Transit,Approved,Unopened
+RET00237,ORD01013,2024-08-16,1,899.0, changed mind ,REFUNDED ,Opened - Good
+RET00238,ORD01015,2024-08-06,1,1079.1,Defective Item,Refunded,Damaged
+RET00239,ORD01016,24-Jul-2024,1,1104.15,Defective Item,Refunded,Unopened
+RET00240,ORD01021,2024-02-11,2,1358.3,Wrong Size,Refunded,Damaged
+RET00241,ORD01027,2024-08-18,1,899.0,Not as Described,In Inspection,Unopened
+RET00242,ORD01029,2024-04-19,1,764.15,Missing Parts,Refunded,Damaged
+RET00243,ORD01035,2024-10-22,4,3196.0,Wrong Size,Refunded,Opened - Good
+RET00244,ORD01037,2024-11-09,1,3239.1,Wrong Size,Refunded,Opened - Good
+RET00245,ORD01046,2024-08-19,1,1599.0,Changed Mind,Refunded,Unopened
+RET00246,ORD01048,2024-03-27,1,1499.0,Not as Described,Refunded,Defective
+RET00247,ORD01056,2024-04-17,1,719.2,Defective Item,Refunded,Opened - Good
+RET00248,ORD01057,2024-04-22,2,1698.3,Not as Described,In Inspection,Opened - Good
+RET00249,ORD01059,2025-01-15,1,1999.0,Not as Described,Refunded,Unopened
+RET00250,ORD01060,2024-10-29,3,12747.45,Damaged in Transit,Refunded,Damaged
+RET00251,ORD01063,2024-11-18,1,1349.25,Damaged in Transit,Approved,Defective
+RET00252,ORD01079,2024-12-02,1,1599.0,Damaged in Transit,Refunded,Opened - Good
+RET00253,ORD01091,16/10/2024,3,3897.0,Damaged in Transit,Refunded,Unopened
+RET00254,ORD01094,2024-04-12,1,3799.05,Changed Mind,Refunded,Damaged
+RET00255,ORD01096,2024-04-07,1,1979.1,Quality Below Expectation,Refunded,Opened - Good
+RET00256,ORD01110,2024-06-23,1,1399.0,Quality Below Expectation,Refunded,Unopened
+RET00257,ORD01111,2024-11-08,2,1258.2, defective item ,REFUNDED ,Opened - Good
+RET00258,ORD01113,2024-12-11,1,1349.1,Wrong Size,Refunded,Unopened
+RET00259,ORD01124,2025-01-11,2,2078.4,Changed Mind,Refunded,Damaged
+RET00260,ORD01126,2024-06-05,4,9996.0,Defective Item,In Inspection,Unopened
+RET00261,ORD01139,2024-06-30,1,719.1,Wrong Size,Refunded,Unopened
+RET00262,ORD01140,2024-12-11,1,2624.25,Damaged in Transit,Refunded,Damaged
+RET00263,ORD01144,2024-02-21,1,1189.15,Wrong Size,Refunded,Damaged
+RET00264,ORD01145,2024-05-07,1,699.0,Changed Mind,Refunded,Damaged
+RET00265,ORD01152,2024-10-03,3,2097.0,Missing Parts,Refunded,Opened - Good
+RET00266,ORD01165,2024-03-14,2,1798.0,Changed Mind,Refunded,Opened - Good
+RET00267,ORD01173,2024-06-25,2,3958.2,Not as Described,Refunded,Opened - Good
+RET00268,ORD01175,2024-08-26,1,2999.0,Damaged in Transit,Refunded,Unopened
+RET00269,ORD01179,2025-01-13,2,4398.0, wrong size ,APPROVED ,Opened - Good
+RET00270,ORD01186,2024-07-31,1,699.0,Damaged in Transit,Refunded,Opened - Good
+RET00271,ORD01202,2024-09-21,1,-4749.05,Defective Item,Refunded,Defective
+RET00272,ORD01206,2024-10-07,1,379.05,Quality Below Expectation,Refunded,Unopened
+RET00273,ORD01221,2024-09-14,1,1399.0,Damaged in Transit,In Inspection,Defective
+RET00274,ORD01223,2024-03-27,3,1782.45,Missing Parts,Refunded,Defective
+RET00275,ORD01225,2024-10-18,1,1869.15,Wrong Size,Refunded,Opened - Good
+RET00276,ORD01240,2024-11-18,2,4178.1,Wrong Size,Refunded,Defective
+RET00277,ORD01241,2024-03-15,1,1499.0,Damaged in Transit,Refunded,Unopened
+RET00278,ORD01243,2024-08-02,1,2374.05,Damaged in Transit,Refunded,Opened - Good
+RET00279,ORD01245,2024-12-18,1,1274.15,Defective Item,In Inspection,Unopened
+RET00280,ORD01253,2024-10-06,1,2089.05,Not as Described,Refunded,Opened - Good
+RET00281,ORD01256,2024-01-29,1,764.15,Not as Described,Refunded,Defective
+RET00282,ORD01257,2024-04-21,2,2518.2,Wrong Size,Refunded,Damaged
+RET00283,ORD01271,2024-10-21,1,1359.15,Wrong Size,Approved,Opened - Good
+RET00284,ORD01277,2024-08-11,1,719.1,Wrong Size,Refunded,Opened - Good
+RET00285,ORD01278,2024-09-09,1,594.15, wrong size ,REFUNDED ,Unopened
+RET00286,ORD01280,2024-10-14,1,1869.15,Quality Below Expectation,Refunded,Defective
+RET00287,ORD01286,2024-12-12,2,3518.4,Quality Below Expectation,Refunded,Unopened
+RET00288,ORD01287,2024-08-16,3,1349.1,Wrong Size,Refunded,Opened - Good
+RET00289,ORD01291,2024-12-13,2,3228.3,Wrong Size,Refunded,Defective
+RET00290,ORD01296,2024-08-06,2,7198.0,Quality Below Expectation,Refunded,Opened - Good
+RET00291,ORD01297,2024-11-18,2,5398.0,Wrong Size,Refunded,Defective
+RET00292,ORD01303,2024-10-29,1,3799.05,Wrong Size,Refunded,Defective
+RET00293,ORD01304,2024-09-07,1,1519.05,Wrong Size,Refunded,Defective
+RET00294,ORD01310,2024-05-14,2,2038.3,Defective Item,Refunded,
+RET00295,ORD01314,2024-08-17,2,4178.1,Quality Below Expectation,Refunded,Damaged
+RET00296,ORD01315,2024-10-11,1,809.1,Damaged in Transit,Refunded,
+RET00297,ORD01328,2024-12-13,1,664.05,Missing Parts,Refunded,Opened - Good
+RET00298,ORD01329,2024-10-14,2,1328.1,Changed Mind,Refunded,Defective
+RET00299,ORD01331,2024-03-27,1,799.0,Quality Below Expectation,Refunded,Unopened
+RET00300,ORD01338,2024-08-12,2,3958.2,Wrong Size,Refunded,Unopened
+RET00301,ORD01339,2024-01-31,1,2699.0,Quality Below Expectation,Refunded,Opened - Good
+RET00302,ORD01346,2025-01-12,1,1799.0,Damaged in Transit,Refunded,Defective
+RET00303,ORD01351,2024-01-30,1,664.05, damaged in transit ,REFUNDED ,Opened - Good
+RET00304,ORD01355,2024-12-25,2,2798.0,Wrong Size,Refunded,
+RET00305,ORD01375,2024-09-12,1,1614.15,Defective Item,Refunded,
+RET00306,ORD01376,2024-07-10,4,9176.6, wrong size ,REFUNDED ,Opened - Good
+RET00307,ORD01377,2024-03-06,1,2499.0,Wrong Item Shipped,Refunded,Defective
+RET00308,ORD01386,2024/12/02,1,1019.15,Defective Item,Refunded,Unopened
+RET00309,ORD01387,2024-12-24,1,1439.1,Changed Mind,Refunded,Damaged
+RET00310,ORD01407,2024-08-30,1,2299.0,Quality Below Expectation,Refunded,
+RET00311,ORD01412,2024-07-28,3,11397.15,Changed Mind,Refunded,Defective
+RET00312,ORD01414,2024-10-09,4,13296.2,Defective Item,Refunded,Damaged
+RET00313,ORD01423,2024-10-22,1,1279.2,Defective Item,Refunded,Defective
+RET00314,ORD01424,2024-02-21,4,5316.2,Wrong Size,Refunded,Opened - Good
+RET00315,ORD01426,2024-12-13,1,639.2,Changed Mind,Refunded,Defective
+RET00316,ORD01429,2024-10-05,3,4332.45,Wrong Size,Refunded,Opened - Good
+RET00317,ORD01434,2025-01-05,1,2564.05,Wrong Size,Refunded,Opened - Good
+RET00318,ORD01442,2025-01-03,1,1759.2,Defective Item,Refunded,Damaged
+RET00319,ORD01447,2024-12-27,1,1439.1,Not as Described,Approved,Damaged
+RET00320,ORD01450,06/02/2024,1,3599.1,Quality Below Expectation,Refunded,Opened - Good
+RET00321,ORD01454,2024-03-30,1,3599.1, wrong size ,REFUNDED ,Opened - Good
+RET00322,ORD01461,2024-04-10,1,3199.2,Not as Described,Refunded,Defective
+RET00323,ORD01463,2024-12-20,1,3799.05,Not as Described,Refunded,Defective
+RET00324,ORD01468,2024-01-13,1,594.15,Missing Parts,Refunded,Damaged
+RET00325,ORD01471,2024-11-21,2,2698.2,Defective Item,Refunded,Defective
+RET00326,ORD01473,2024-06-14,1,809.1,Damaged in Transit,Refunded,Opened - Good
+RET00327,ORD01474,2024-09-21,1,1259.1,Wrong Size,Refunded,Damaged
+RET00328,ORD01482,2024-09-28,1,1799.0,Damaged in Transit,Refunded,Unopened
+RET00329,ORD01491,2024-11-03,3,6372.45,Defective Item,Approved,Opened - Good
+RET00330,ORD01493,2024-02-22,1,1979.1,Changed Mind,Refunded,Defective
+RET00331,ORD01495,2024-08-01,2,3738.3,Not as Described,Refunded,Opened - Good
+RET00332,ORD01499,2024-02-17,1,999.0,Not as Described,Refunded,Damaged
+RET00333,ORD01500,2024-07-04,1,1079.1,Changed Mind,Refunded,Damaged
+RET00334,ORD01505,2024-12-05,1,4999.0,Damaged in Transit,Refunded,Opened - Good
+RET00335,ORD01506,2024-12-07,1,1019.15,Wrong Size,Refunded,Opened - Good
+RET00336,ORD01510,2024-12-16,4,1526.6,Quality Below Expectation,Refunded,Damaged
+RET00337,ORD01512,2024-07-08,1,1234.05,Changed Mind,Refunded,Opened - Good
+RET00338,ORD01513,2024-06-11,1,1199.0,Wrong Size,Refunded,Opened - Good
+RET00339,ORD01514,2025-01-12,1,3199.2,Quality Below Expectation,Refunded,Opened - Good
+RET00340,ORD01517,2024-08-26,1,699.0,Damaged in Transit,Approved,Unopened
+RET00341,ORD01519,16/10/2024,2,3198.0,Wrong Item Shipped,Refunded,Damaged
+RET00342,ORD01520,2024-11-19,1,381.65,Wrong Size,Refunded,Opened - Good
+RET00343,ORD01527,01-Apr-2024,1,1329.05,Wrong Size,Refunded,Opened - Good
+RET00344,ORD01528,2024-06-16,2,4178.1,Wrong Size,Refunded,Defective
+RET00345,ORD01532,2024-08-09,1,1899.0,Wrong Size,In Inspection,Opened - Good
+RET00346,ORD01533,2024-04-24,1,3999.0,Not as Described,Refunded,Unopened
+RET00347,ORD01535,2024-10-30,1,1169.1,Damaged in Transit,Refunded,Opened - Good
+RET00348,ORD01536,2024-08-09,1,699.0,Damaged in Transit,Refunded,Opened - Good
+RET00349,ORD01539,2024-05-11,1,2199.0,Quality Below Expectation,Approved,Opened - Good
+RET00350,ORD01547,11-Jan-2025,3,5097.0,Wrong Size,Refunded,Unopened
+RET00351,ORD01564,2024-03-09,3,3597.0,Not as Described,Refunded,Damaged
+RET00352,ORD01565,2024-10-08,1,3599.1,Quality Below Expectation,In Inspection,Opened - Good
+RET00353,ORD01567,2024-03-18,1,1199.0, changed mind ,REFUNDED ,Defective
+RET00354,ORD01583,2024-12-04,1,1259.1,Quality Below Expectation,Refunded,Opened - Good
+RET00355,ORD01592,2024-08-25,1,1099.0,Not as Described,Refunded,Opened - Good
+RET00356,ORD01604,2024-10-24,1,1189.15,Damaged in Transit,Refunded,Opened - Good
+RET00357,ORD01609,2024-05-23,2,3228.1,Wrong Size,Refunded,Unopened
+RET00358,ORD01613,2024-09-27,2,6798.3,Wrong Size,Refunded,Opened - Good
+RET00359,ORD01615,2024-12-22,1,1529.15,Defective Item,Refunded,Damaged
+RET00360,ORD01617,2024-02-22,2,3198.0,Changed Mind,Refunded,Unopened
+RET00361,ORD01620,2024-06-01,1,2199.0,Damaged in Transit,Refunded,Opened - Good
+RET00362,ORD01621,2024-10-15,1,3499.0,Damaged in Transit,Refunded,Opened - Good
+RET00363,ORD01623,2024-05-13,1,1799.1,,Approved,Opened - Good
+RET00364,ORD01624,2024-02-03,1,1104.15,Defective Item,In Inspection,Unopened
+RET00365,ORD01634,2024-04-06,1,1199.0,Wrong Size,Refunded,Unopened
+RET00366,ORD01635,2024-08-04,1,1599.0,Changed Mind,Refunded,Opened - Good
+RET00367,ORD01640,2024-06-20,1,699.0,Damaged in Transit,In Inspection,Unopened
+RET00368,ORD01651,2024-10-11,1,1804.05,Wrong Size,Approved,Opened - Good
+RET00369,ORD01652,2024-12-26,1,2499.0,Defective Item,Refunded,Opened - Good
+RET00370,ORD01656,09-Sep-2024,3,5397.3,Changed Mind,Approved,Defective
+RET00371,ORD01661,2024-06-06,1,1899.05,Wrong Item Shipped,Refunded,Unopened
+RET00372,ORD01662,2024-12-07,1,559.2,Wrong Size,In Inspection,Damaged
+RET00373,ORD01667,2024-07-14,1,1999.2,,Refunded,Opened - Good
+RET00374,ORD01673,2024-05-26,1,3599.0,Quality Below Expectation,Refunded,Damaged
+RET00375,ORD01675,2024-03-10,1,1709.1,Wrong Size,Refunded,Damaged
+RET00376,ORD01681,2024-03-19,4,2796.0,Changed Mind,Refunded,Unopened
+RET00377,ORD01697,2024-01-29,1,1274.15,Not as Described,Refunded,Defective
+RET00378,ORD01701,2024-04-01,1,2199.0,Damaged in Transit,Refunded,Opened - Good
+RET00379,ORD01703,2024-04-04,2,1438.2,Quality Below Expectation,Refunded,Unopened
+RET00380,ORD01711,2024-05-21,1,1199.0,Not as Described,Refunded,Damaged
+RET00381,ORD01724,2024-11-10,1,2464.15,Wrong Size,Refunded,Opened - Good
+RET00382,ORD01732,2024-07-29,1,2374.05,,Refunded,Opened - Good
+RET00383,ORD01735,2024-02-26,1,1899.0,Wrong Size,Refunded,Damaged
+RET00384,ORD01740,2024-10-09,1,1359.15, changed mind ,REFUNDED ,Defective
+RET00385,ORD01745,31-Jul-2024,2,678.3,Changed Mind,Refunded,Opened - Good
+RET00386,ORD01751,2024-10-15,2,2598.0,Damaged in Transit,Refunded,Opened - Good
+RET00387,ORD01752,2024-09-21,1,-3399.15, wrong size ,REFUNDED ,Unopened
+RET00388,ORD01753,2024-11-26,1,3599.0,Wrong Size,Approved,Opened - Good
+RET00389,ORD01756,2024-11-20,3,5172.75,Changed Mind,Refunded,Opened - Good
+RET00390,ORD01759,2024-06-03,1,1274.15,Damaged in Transit,Refunded,
+RET00391,ORD01769,01-Feb-2024,1,1329.05,,In Inspection,
+RET00392,ORD01772,2024-03-29,2,6648.1,Changed Mind,Refunded,Opened - Good
+RET00393,ORD01779,2024-04-27,3,7647.45,Not as Described,Refunded,Opened - Good
+RET00394,ORD01784,28/10/2024,1,594.15,Not as Described,Refunded,Damaged
+RET00395,ORD01785,2024-03-18,1,2899.0,Wrong Size,Refunded,Defective
+RET00396,ORD01790,2024-03-30,1,799.2,Damaged in Transit,Refunded,Damaged
+RET00397,ORD01792,2025-01-17,1,639.2, not as described ,REFUNDED ,Opened - Good
+RET00398,ORD01799,2024-02-12,3,1992.15, missing parts ,REFUNDED ,Defective
+RET00399,ORD01804,2024-05-16,2,1188.3,Not as Described,Refunded,Damaged
+RET00400,ORD01810,2024-03-21,1,1104.15,Defective Item,Refunded,Unopened
+RET00401,ORD01812,2024-09-16,1,4139.1,Damaged in Transit,Refunded,
+RET00402,ORD01817,2024-11-24,1,2624.25,Not as Described,Refunded,Opened - Good
+RET00403,ORD01822,2024-06-01,1,4599.0,Defective Item,Refunded,Unopened
+RET00404,ORD01823,2024-12-07,1,1869.15,Quality Below Expectation,Refunded,Opened - Good
+RET00405,ORD01826,2024-10-31,1,1649.25,Changed Mind,Refunded,Opened - Good
+RET00406,ORD01834,2024-10-11,1,1424.05,Wrong Size,Refunded,Defective
+RET00407,ORD01846,2024-05-06,4,6396.0, wrong size ,REFUNDED ,Defective
+RET00408,ORD01850,2024-05-25,1,2159.2,Wrong Size,Approved,Unopened
+RET00409,ORD01859,2024-07-04,1,4249.15,Missing Parts,Refunded,Defective
+RET00410,ORD01862,2024-01-18,1,1399.0,Wrong Size,Refunded,Opened - Good
+RET00411,ORD01864,2024-06-30,1,1599.2,,Refunded,Opened - Good
+RET00412,ORD01866,2024-12-06,3,3057.45,,REFUNDED ,Damaged
+RET00413,ORD01869,2024-07-03,1,2564.05,Wrong Size,Refunded,Damaged
+RET00414,ORD01879,2024-11-06,1,1139.05,Wrong Size,Refunded,Defective
+RET00415,ORD01886,2024-05-31,1,1529.1,Wrong Size,Refunded,Opened - Good
+RET00416,ORD01887,2024-09-27,1,1044.05,Missing Parts,Refunded,Damaged
+RET00417,ORD01896,27/07/2024,3,2397.0,Changed Mind,Refunded,Unopened
+RET00418,ORD01902,2024-08-27,1,899.0,Not as Described,Refunded,Damaged
+RET00419,ORD01909,2024-04-24,1,1599.0,Wrong Size,Refunded,Opened - Good
+RET00420,ORD01911,2024-08-31,1,1399.0,Wrong Size,Refunded,Opened - Good
+RET00421,ORD01914,2024-03-21,2,2198.0,Damaged in Transit,Refunded,Unopened
+RET00422,ORD01918,2024-10-28,2,2238.4,Damaged in Transit,Refunded,Opened - Good
+RET00423,ORD01919,2024-07-29,2,3038.1,Wrong Size,Refunded,Defective
+RET00424,ORD01924,2024-10-07,2,2278.1,Quality Below Expectation,Refunded,Opened - Good
+RET00425,ORD01928,2024-10-22,1,1189.15,Wrong Size,Refunded,Unopened
+RET00426,ORD01935,2024-02-10,1,1709.1, changed mind ,REFUNDED ,Opened - Good
+RET00427,ORD01947,2024-01-27,3,5697.0, wrong size ,REFUNDED ,Opened - Good
+RET00428,ORD01950,2024-07-01,1,4599.0,Defective Item,In Inspection,Opened - Good
+RET00429,ORD01955,2024-01-19,2,4368.1,Quality Below Expectation,Refunded,Defective
+RET00430,ORD01956,2024-08-16,1,699.0,Changed Mind,Refunded,Damaged
+RET00431,ORD01960,2024-06-22,3,7692.15,Wrong Size,Refunded,Unopened
+RET00432,ORD01961,2024-02-04,1,1699.0, changed mind ,REFUNDED ,Defective
+RET00433,ORD01964,2024-07-22,1,1424.05,Changed Mind,Refunded,Opened - Good
+RET00434,ORD01973,2024-10-01,1,1099.0,Defective Item,Approved,Defective
+RET00435,ORD01975,2024-11-05,1,2799.2,Not as Described,Refunded,
+RET00436,ORD01977,2024-01-23,1,629.1,Changed Mind,Refunded,Unopened
+RET00437,ORD01983,2024-09-21,4,15996.0,Wrong Size,Approved,Unopened
+RET00438,ORD01984,2024-05-25,1,1799.0,Wrong Item Shipped,Refunded,Opened - Good
+RET00439,ORD01994,2024-11-03,2,758.1,Damaged in Transit,Refunded,Damaged
+RET00440,ORD01996,2024-06-07,4,10436.4,Wrong Size,Refunded,Opened - Good
+RET00441,ORD02000,26-Dec-2024,1,1299.0,Changed Mind,Refunded,Damaged
+RET00442,ORD02002,2024-10-02,1,699.0,Quality Below Expectation,Approved,Defective
+RET00443,ORD02006,2024-11-15,1,799.2,Wrong Item Shipped,Refunded,Defective
+RET00444,ORD02010,2024-11-09,1,959.2,Defective Item,Refunded,Damaged
+RET00445,ORD02013,2024-12-30,1,629.1,Damaged in Transit,Refunded,Opened - Good
+RET00446,ORD02017,2024-06-02,1,3239.1,Quality Below Expectation,Refunded,Damaged
+RET00447,ORD02020,2024-12-03,1,2199.0,Wrong Size,Refunded,Opened - Good
+RET00448,ORD02021,2024-04-18,1,381.65,Changed Mind,Refunded,Unopened
+RET00449,ORD02026,2024-08-04,4,17476.2,Wrong Item Shipped,Refunded,Unopened
+RET00450,ORD02028,2024-04-06,1,1599.0,Defective Item,Refunded,Damaged
+RET00451,ORD02029,2024-11-16,1,1899.0,Quality Below Expectation,Approved,Opened - Good
+RET00452,ORD02033,2024-01-25,3,4797.0,,Approved,Opened - Good
+RET00453,ORD02034,2024-11-10,1,1759.2,Wrong Size,Refunded,Unopened
+RET00454,ORD02044,2024-12-13,1,799.0,Wrong Size,Refunded,Unopened
+RET00455,ORD02047,2024-12-08,1,974.25,Not as Described,Refunded,Defective
+RET00456,ORD02050,2024-10-14,1,1039.2,Missing Parts,Refunded,Damaged
+RET00457,ORD02051,2024-03-15,1,1439.1,Missing Parts,Refunded,Opened - Good
+RET00458,ORD02059,2024-12-06,3,1782.45,Defective Item,In Inspection,Unopened
+RET00459,ORD02062,20/07/2024,1,1104.15,Changed Mind,Refunded,Damaged
+RET00460,ORD02067,2024-04-04,2,4368.1,Not as Described,Approved,Defective
+RET00461,ORD02071,22/04/2024,1,1499.0,Not as Described,Refunded,Opened - Good
+RET00462,ORD02073,2024-06-11,1,1799.1,Wrong Item Shipped,Refunded,Opened - Good
+RET00463,ORD02103,2024-10-24,3,-10797.0,Damaged in Transit,Refunded,Unopened
+RET00464,ORD02105,2024-10-25,2,3198.0,Not as Described,Refunded,Opened - Good
+RET00465,ORD02107,2024-12-26,1,2249.1,Defective Item,Refunded,Opened - Good
+RET00466,ORD02108,2024-11-26,1,359.2,Wrong Size,Refunded,Damaged
+RET00467,ORD02113,2024-05-25,2,2398.4,Changed Mind,Refunded,Unopened
+RET00468,ORD02116,2024-12-25,1,3399.15,Wrong Size,Refunded,Defective
+RET00469,ORD02130,2024-02-28,2,3958.2, wrong size ,REFUNDED ,Defective
+RET00470,ORD02135,2024-03-05,2,3038.1,,Refunded,Opened - Good
+RET00471,ORD02137,2024-09-05,1,2299.0,Not as Described,In Inspection,Opened - Good
+RET00472,ORD02138,2024-10-28,1,1439.1,Not as Described,Approved,Damaged
+RET00473,ORD02141,2024-12-24,3,5607.45,Damaged in Transit,Refunded,Opened - Good
+RET00474,ORD02143,2024-10-10,1,1199.0,Wrong Size,Refunded,Damaged
+RET00475,ORD02155,2024-08-20,1,699.0,Changed Mind,Refunded,Opened - Good
+RET00476,ORD02170,2024-11-21,3,4077.45,Quality Below Expectation,Refunded,Unopened
+RET00477,ORD02171,2024-06-25,4,3596.0,Damaged in Transit,Refunded,Unopened
+RET00478,ORD02177,2024-02-13,4,9716.4,Wrong Size,Refunded,Defective
+RET00479,ORD02186,2024-04-05,1,1444.15,Defective Item,Refunded,Opened - Good
+RET00480,ORD02189,2024-01-21,1,1079.1,Changed Mind,Refunded,Unopened
+RET00481,ORD02192,2024-09-17,2,2468.1,Not as Described,Refunded,Opened - Good
+RET00482,ORD02196,2024-09-15,1,424.15,Quality Below Expectation,Refunded,Opened - Good
+RET00483,ORD02205,2024-07-15,3,5412.15,Quality Below Expectation,Refunded,Damaged
+RET00484,ORD02211,2024-11-02,2,2548.3,Defective Item,Refunded,Unopened
+RET00485,ORD02212,2024-06-15,2,2518.2,Damaged in Transit,In Inspection,Opened - Good
+RET00486,ORD02231,07/01/2025,1,1299.0,Missing Parts,Refunded,Damaged
+RET00487,ORD02232,2024-09-29,1,1999.0,Changed Mind,In Inspection,Opened - Good
+RET00488,ORD02240,2024-03-21,1,2299.0,Wrong Item Shipped,Approved,Opened - Good
+RET00489,ORD02242,2024-04-15,4,14716.8,Defective Item,Refunded,Defective
+RET00490,ORD02243,2024-02-23,1,2089.05,,Refunded,Opened - Good
+RET00491,ORD02251,2024-08-08,1,799.0, changed mind ,REFUNDED ,Opened - Good
+RET00492,ORD02252,2024-01-28,3,1139.05,Wrong Size,Refunded,Unopened
+RET00493,ORD02254,2024-11-27,3,4497.0,Damaged in Transit,Refunded,Unopened
+RET00494,ORD02258,2024-04-18,1,2549.15,Changed Mind,Refunded,Defective
+RET00495,ORD02263,2024-11-15,1,1614.15, not as described ,IN INSPECTION ,Damaged
+RET00496,ORD02264,2024-05-29,1,2199.0,Not as Described,Approved,Damaged
+RET00497,ORD02273,2024-07-12,1,1979.1,Wrong Size,Refunded,Opened - Good
+RET00498,ORD02275,2024-02-06,1,1139.05,Wrong Size,Refunded,Damaged
+RET00499,ORD02299,18/08/2024,1,2319.2, damaged in transit ,REFUNDED ,Opened - Good
+RET00500,ORD02320,2024-08-01,1,1799.0,Changed Mind,Refunded,Opened - Good
+RET00501,ORD02321,2024-11-09,1,1119.2,Changed Mind,Refunded,Opened - Good
+RET00502,ORD02336,2024-12-04,1,1139.05,Quality Below Expectation,Refunded,Unopened
+RET00503,ORD02343,2024-11-26,1,2174.25,Damaged in Transit,Refunded,Defective
+RET00504,ORD02348,2024-04-17,1,1399.0,Wrong Size,Refunded,Defective
+RET00505,ORD02349,2024-10-03,1,1299.0,Quality Below Expectation,Refunded,Opened - Good
+RET00506,ORD02350,2024-09-18,1,1869.15,Changed Mind,Refunded,Unopened
+RET00507,ORD02351,2024-09-08,1,2899.0,,Refunded,
+RET00508,ORD02359,2024-09-04,1,699.0,Quality Below Expectation,In Inspection,Damaged
+RET00509,ORD02363,2024-04-21,2,9498.1,Not as Described,Refunded,Damaged
+RET00510,ORD02369,2024-09-04,2,7998.0,Wrong Size,Refunded,Defective
+RET00511,ORD02370,2024-10-24,1,719.2,Damaged in Transit,Refunded,Opened - Good
+RET00512,ORD02372,2024-03-25,1,1274.15,Defective Item,Refunded,Opened - Good
+RET00513,ORD02384,2024-11-25,2,1618.2,Missing Parts,In Inspection,Opened - Good
+RET00514,ORD02385,2024-06-23,1,899.0,Defective Item,Refunded,Damaged
+RET00515,ORD00003,2024-09-04,1,1299.0,Damaged in Transit,Refunded,Opened - Good
+RET00516,ORD00014,2024-10-01,1,4499.1,Not as Described,Refunded,Opened - Good
+RET00517,ORD00064,2024-11-10,1,1699.0,Wrong Size,Refunded,Opened - Good
+RET00518,ORD00067,2024-02-20,1,1519.05,Wrong Size,Refunded,Opened - Good
+RET00519,ORD00069,2024-05-06,1,1019.15,Wrong Size,Refunded,Opened - Good
+RET00520,ORD00073,2024-02-23,1,499.0,Changed Mind,Refunded,Opened - Good
+RET00521,ORD00131,2024-10-05,1,1199.0,Quality Below Expectation,Refunded,Opened - Good
+RET00522,ORD00141,2024-04-17,1,899.0,Damaged in Transit,Refunded,Opened - Good
+RET00523,ORD00216,2024-05-15,1,3599.0, wrong size ,REFUNDED ,Opened - Good
+RET00524,ORD00218,2024-12-11,1,2699.1, damaged in transit ,REFUNDED ,Opened - Good
+RET00525,ORD00232,2024-03-07,1,699.0,Wrong Size,Refunded,Opened - Good
+RET00526,ORD00321,2024-11-11,1,2497.5,Changed Mind,Refunded,Opened - Good
+RET00527,ORD00365,2024-10-15,1,3999.0,Wrong Size,Refunded,Opened - Good
+RET00528,ORD00377,2024-06-16,1,699.0,Damaged in Transit,Refunded,Opened - Good
+RET00529,ORD00448,2024-09-10,1,1699.0,Not as Described,Refunded,Opened - Good
+RET00530,ORD00452,2024-11-24,1,1699.15,Wrong Item Shipped,Refunded,Opened - Good
+RET00531,ORD00457,2024-03-02,1,1169.1,Not as Described,Refunded,Opened - Good
+RET00532,ORD00466,2024-07-03,4,1299.0,Damaged in Transit,Refunded,Opened - Good
+RET00533,ORD00479,2024-08-29,1,719.1,Wrong Item Shipped,Refunded,Opened - Good
+RET00534,ORD00521,2024-03-03,1,2069.1,Changed Mind,Refunded,Opened - Good
+RET00535,ORD00618,2024-09-05,1,4999.0,Missing Parts,Refunded,Opened - Good
+RET00536,ORD00646,2025-01-17,1,1169.1,Damaged in Transit,Refunded,Opened - Good
+RET00537,ORD00667,2024-12-25,1,559.2,Wrong Size,Refunded,Opened - Good
+RET00538,ORD00671,2024-02-29,1,1519.05,,Refunded,Opened - Good
+RET00539,ORD99001,2024-10-23,1,1491.76,Changed Mind,Pending Audit,Opened - Good
+RET00540,ORD99002,2024-03-16,1,1068.93,Changed Mind,Pending Audit,Opened - Good
+RET00541,ORD99003,2024-11-20,1,1739.47,Damaged in Transit,Pending Audit,Opened - Good
+RET00542,ORD99004,2024-10-10,1,1488.78,Changed Mind,Pending Audit,Opened - Good
+RET00543,ORD99005,2024-03-11,1,774.09,Wrong Size,Pending Audit,Opened - Good
+RET00544,ORD99006,2024-04-16,1,711.21,Damaged in Transit,Pending Audit,Opened - Good
+RET00545,ORD99007,2024-11-14,1,1843.9,Changed Mind,Pending Audit,Opened - Good
+RET00546,ORD99008,2024-08-17,1,1754.21,Defective Item,Pending Audit,Opened - Good
+RET00547,ORD99009,2024-03-14,1,630.85,Wrong Size,Pending Audit,Opened - Good
+RET00548,ORD99010,2024-08-14,1,1964.67,Defective Item,Pending Audit,Opened - Good
+RET00549,ORD99011,2024-09-07,1,1909.45,Wrong Size,Pending Audit,Opened - Good
+RET00550,ORD99012,2024-10-12,1,1915.77,Changed Mind,Pending Audit,Opened - Good
+RET00183,ORD00797,2024-04-30,1,1799.0,Defective Item,Refunded,Damaged
+RET00425,ORD01928,2024-10-22,1,1189.15,Wrong Size,Refunded,Unopened
+RET00106,ORD00443,2024-02-04,1,2199.0,Wrong Item Shipped,Refunded,Unopened
+RET00429,ORD01955,2024-01-19,2,4368.1,Quality Below Expectation,Refunded,Defective
+RET00313,ORD01423,2024-10-22,1,1279.2,Defective Item,Refunded,Defective
+RET00421,ORD01914,2024-03-21,2,2198.0,Damaged in Transit,Refunded,Unopened
+RET00224,ORD00944,08/02/2024,1,1329.05,Wrong Size,Refunded,
+RET00500,ORD02320,2024-08-01,1,1799.0,Changed Mind,Refunded,Opened - Good
+RET00520,ORD00073,2024-02-23,1,499.0,Changed Mind,Refunded,Opened - Good
+RET00073,ORD00293,2024-07-26,2,3998.0,Quality Below Expectation,Refunded,Opened - Good

@@ -1,0 +1,6 @@
+product_id,product_name,category,units_sold,returned_units,unit_return_rate_pct,total_refund
+P015,Tailored Formal Blazer,Apparel,81,32,39.51,120169.95
+P009,Slim Fit Cotton Shirt,Apparel,96,36,37.5,39387.15
+P027,Ceramic Coffee Mug Set,Home & Kitchen,91,34,37.36,22298.1
+P012,Floral Summer Dress,Apparel,86,30,34.88,59153.1
+P018,Canvas Everyday Sneakers,Footwear,102,34,33.33,51487.8

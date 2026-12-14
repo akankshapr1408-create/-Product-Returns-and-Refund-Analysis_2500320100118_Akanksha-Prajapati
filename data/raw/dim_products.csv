@@ -1,0 +1,41 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+P001,Wireless Earbuds Pro,Electronics,Audio,2499.0,1450.0
+P002,Bluetooth Speaker Mini,Electronics,Audio,1799.0,1020.0
+P003,USB-C Fast Charger 65W,Electronics,Power,1299.0,680.0
+P004,Smart Fitness Band,Electronics,Wearables,2999.0,1750.0
+P005,Mechanical Keyboard TKL,electronics,Peripherals,3499.0,2100.0
+P006,Wireless Optical Mouse,Electronics,Peripherals,899.0,470.0
+P007,Portable SSD 500GB,Electronics,Storage,4599.0,3100.0
+P008,Webcam HD 1080p,Electronics,Peripherals,2199.0,1280.0
+P009,Slim Fit Cotton Shirt,Apparel,Topwear,1199.0,560.0
+P010,Denim Stretch Jeans,Apparel,Bottomwear,1899.0,910.0
+P011,Hooded Fleece Sweatshirt,Apparel,Winterwear,1599.0,780.0
+P012,Floral Summer Dress,Apparel,Ethnic & Casual,2199.0,1050.0
+P013,Linen Casual Trousers,Apparel,Bottomwear,1699.0,820.0
+P014,Polo Collar T-Shirt,Apparel,Topwear,799.0,360.0
+P015,Tailored Formal Blazer,Apparel,Outerwear,3999.0,2050.0
+P016,Kurta Cotton Set,Apparel,Ethnic & Casual,1499.0,690.0
+P017,Running Cushion Shoes,Footwear,Sports Shoes,2899.0,1520.0
+P018,Canvas Everyday Sneakers,Footwear,Casual Shoes,1599.0,790.0
+P019,Leather Formal Loafers,Footwear,Formal Shoes,2699.0,1410.0
+P020,Trail Trekking Boots,Footwear,Outdoor,3599.0,1950.0
+P021,Memory Foam Slides,Footwear,Sandals,699.0,310.0
+P022,Knitted Walking Shoes,Footwear,Casual Shoes,2199.0,1120.0
+P023,Ankle Sports Socks Pack,Footwear,Footwear Care,449.0,180.0
+P024,Heel Comfort Sandals,Footwear,Sandals,1399.0,670.0
+P025,Non-Stick Frypan 24cm,home & kitchen,Cookware,1299.0,640.0
+P026,Electric Kettle 1.5L, HOME & KITCHEN ,Appliances,1499.0,820.0
+P027,Ceramic Coffee Mug Set,Home & Kitchen,Dining,699.0,310.0
+P028,Insulated Steel Flask, HOME & KITCHEN ,Drinkware,899.0,420.0
+P029,Cotton Bedsheet Queen,home & kitchen,Bedding,1599.0,790.0
+P030,Air Fryer Basket 4L,Home & Kitchen,Appliances,4999.0,2950.0
+P031,Spice Rack 12-Jar Set,home & kitchen,Storage,1099.0,520.0
+P032,LED Desk Study Lamp,Home & Kitchen,Lighting,1199.0,590.0
+P033,Laptop Backpack 15.6in,Accessories,Bags,1799.0,890.0
+P034,Polarized Sunglasses,Accessories,Eyewear,999.0,420.0
+P035,Leather Bifold Wallet,Accessories,Wallets,799.0,350.0
+P036,Analog Wrist Watch,Accessories,Watches,2299.0,1180.0
+P037,Canvas Travel Duffle,Accessories,Bags,1999.0,1020.0
+P038,Silicone Phone Case,Accessories,Mobile Gear,399.0,140.0
+P039,Braided Nylon Watch Strap,Accessories,Watches,499.0,190.0
+P040,Anti-Theft Crossbody Sling,Accessories,Bags,1299.0,610.0

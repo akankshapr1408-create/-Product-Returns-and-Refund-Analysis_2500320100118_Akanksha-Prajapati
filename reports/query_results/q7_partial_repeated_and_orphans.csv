@@ -1,0 +1,5 @@
+audit_category,record_count,total_units,total_refund_amount
+Full,431,660,1129553.95
+Partial,107,126,242387.5
+Repeated-Return Orders,24,52,92070.7
+Orphan Returns (No Matching Order),12,12,17293.09

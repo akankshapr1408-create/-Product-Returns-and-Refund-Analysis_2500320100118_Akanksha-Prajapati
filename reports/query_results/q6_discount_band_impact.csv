@@ -1,0 +1,4 @@
+discount_band,total_orders,returned_orders,order_return_rate_pct,net_sales_amount,total_refund_amount,refund_rate_pct
+High Discount (15%+),592,159,26.86,1416208.1,354573.9,25.04
+No Discount (0%),942,202,21.44,2743344.0,571622.6,20.84
+Low Discount (1%-10%),866,153,17.67,2446812.8,445744.95,18.22

@@ -1,0 +1,5 @@
+region,total_orders,returned_orders,order_return_rate_pct,net_sales_amount,total_refund_amount,refund_rate_pct,avg_days_to_return
+West,687,159,23.14,1868874.75,453477.5,24.26,12.0
+South,628,133,21.18,1754202.2,367771.35,20.97,12.29
+East,550,127,23.09,1545441.2,293984.95,19.02,12.73
+North,535,95,17.76,1437846.75,256707.65,17.85,13.9

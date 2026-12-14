@@ -1,0 +1,6 @@
+return_reason,reason_group,return_count,returned_units,total_refund_amount,refund_share_pct
+Wrong Size,Fit & Sizing,130,196,368180.9,26.84
+Damaged in Transit,Logistics,80,121,224108.0,16.34
+Changed Mind,Customer Preference,80,111,173532.6,12.65
+Not as Described,Catalog Accuracy,64,84,134528.2,9.81
+Defective Item,Product Quality,63,94,170335.25,12.42

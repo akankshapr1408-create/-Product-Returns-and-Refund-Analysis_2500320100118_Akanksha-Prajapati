@@ -1,0 +1,20 @@
+issue,rule_applied,rows_affected
+Inconsistent whitespace and casing in dim_customers.region,Trimmed spaces and applied title case to customer region names,16
+Inconsistent whitespace and casing in dim_products.category,Trimmed spaces and applied title case to product categories,6
+Duplicate order_id rows in raw_orders,Kept first occurrence per order_id and removed exact duplicate order records,18
+Mixed date formats in raw_orders.order_date,"Parsed DD/MM/YYYY, DD-MMM-YYYY, and YYYY/MM/DD dates into ISO YYYY-MM-DD",211
+Missing region values in raw_orders,Backfilled blank order region from matching customer_id in dim_customers,25
+Inconsistent casing or spaces in raw_orders region and payment_method,Trimmed whitespace and standardized casing for region and payment_method,70
+Negative or zero quantity in raw_orders,Converted negative order quantities to positive integers using absolute value,14
+Negative or zero unit_price in raw_orders,Replaced invalid order unit_price with catalog price from dim_products,10
+Missing discount_pct values in raw_orders,Replaced blank discount_pct entries with 0.0,30
+Out-of-range discount_pct (<0 or >1) in raw_orders,Scaled percentage-format values >1 by 100 and clamped negative values to 0.0,22
+Duplicate return_id rows in raw_returns,Kept first occurrence per return_id and removed exact duplicate return records,10
+Mixed date formats in raw_returns.return_date,"Parsed DD/MM/YYYY, DD-MMM-YYYY, and YYYY/MM/DD return dates into ISO YYYY-MM-DD",30
+Missing return_reason in raw_returns,Filled blank return_reason with Unspecified,18
+Missing condition_received in raw_returns,Filled blank condition_received with Not Inspected,20
+Inconsistent casing or spaces in raw_returns text fields,Trimmed whitespace and standardized casing for return_reason and return_status,40
+Orphan return rows without matching order_id,Quarantined unmatched returns into orphan_returns.csv without silent deletion,12
+Return date earlier than order date in raw_returns,Adjusted return_date to order_date + 3 days when return_date preceded order_date,10
+Returned quantity greater than ordered quantity,Capped return_qty at the matching order quantity,8
+Negative or excessive refund_amount in raw_returns,Recomputed invalid refund_amount as return_qty * net_unit_price,20
