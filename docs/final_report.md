@@ -1,22 +1,16 @@
 # Final Project Report: Product Returns and Refund Analysis
 
-**Student:** Akanksha Prajapati (Roll No. 2500320100118)  
-**Course:** B.Tech 2nd Year — Data Analytics  
-
----
+Student: Akanksha Prajapati (Roll No. 2500320100118)  
+Course: B.Tech 2nd Year (Data Analytics)
 
 ## 1. Abstract
-This project analyzes product returns and refund losses across a full year (2024) of retail e-commerce transactions using Python, SQLite/Oracle SQL, Excel, and Power BI. Starting from raw CSV tables containing injected quality flaws—including duplicates, mixed date strings, negative quantities, missing fields, and orphan return rows—the pipeline cleans and models the data into a star schema without silent deletions. Across **2,400** valid orders (**INR 6,606,364.90** net sales), **514** orders (**21.42%**) produced **538** valid return events totaling **INR 1,371,941.45** in refunds (**20.77%** refund rate). `Wrong Size` (**26.84%** of refund value) and **Apparel** (**28.94%** unit return rate) emerged as the largest controllable drivers of return loss.
-
----
+This project studies product returns and refund losses across a full year (2024) of online retail transactions using Python, SQLite/Oracle SQL, Excel, and Power BI. Starting from raw CSV tables with injected data flaws (duplicates, mixed date formats, negative numbers, missing fields, and orphan returns), the pipeline cleans and organizes the data into a star schema without silently dropping records. Out of 2,400 valid orders (INR 6,606,364.90 net sales), 514 orders (21.42%) resulted in 538 return events totaling INR 1,371,941.45 in refunds (a 20.77% refund rate). Wrong Size (26.84% of total refund value) and Apparel (28.94% unit return rate) turned out to be the biggest avoidable drivers of refund loss.
 
 ## 2. Problem
-E-commerce profitability drops sharply when high return volumes force full or partial refunds. In many retail workflows, order records and return logs come from separate exports with formatting errors, duplicate entries, invalid numbers, and unmatched return records. Without joining returns cleanly to products, regions, discount levels, and return reasons, teams cannot pinpoint where refund losses occur or whether totals match across Python, SQL, Excel, and Power BI.
-
----
+E-commerce profit drops fast when customers return items for full or partial refunds. In many retail setups, order exports and return logs come from separate files filled with formatting mistakes, duplicate IDs, invalid numbers, and unmatched return rows. Without linking returns back to products, regions, discounts, and return reasons, teams cannot see where money is leaking or confirm whether totals match across Python, SQL, Excel, and Power BI.
 
 ## 3. Data and Cleaning
-The raw dataset (`data/raw/`) contains four tables: `dim_customers.csv` (400 rows), `dim_products.csv` (40 rows), `raw_orders.csv` (2,418 rows including duplicates), and `raw_returns.csv` (560 rows including duplicates and orphan returns). Every cleaning step is logged in `reports/data_quality_log.csv`:
+The raw folder (`data/raw/`) holds four source files: `dim_customers.csv` (400 rows), `dim_products.csv` (40 rows), `raw_orders.csv` (2,418 rows including duplicates), and `raw_returns.csv` (560 rows including duplicates and orphan returns). Every cleaning step is tracked in `reports/data_quality_log.csv`:
 
 | Issue | Rule Applied | Rows Affected |
 |---|---|---:|
@@ -40,22 +34,16 @@ The raw dataset (`data/raw/`) contains four tables: `dim_customers.csv` (400 row
 | Returned quantity greater than ordered quantity | Capped `return_qty` at the matching order quantity | 8 |
 | Negative or excessive `refund_amount` in `raw_returns` | Recomputed invalid `refund_amount` as `return_qty * net_unit_price` | 20 |
 
----
-
 ## 4. Design
-The cleaned tables follow a star schema stored in `data/clean/` and loaded into SQLite (`sql/schema.sql`) with an Oracle-ready counterpart (`sql/oracle_schema.sql`):
-- **Fact Tables:** `fact_orders` (`order_id` PK) and `fact_returns` (`return_id` PK, linked to `fact_orders.order_id`).
-- **Dimension Tables:** `dim_date` (`date_key` PK), `dim_customers` (`customer_id` PK), `dim_products` (`product_id` PK), and `dim_reason` (`reason_id` PK).
-- **Audit Table:** `orphan_returns` holds the **12** return records missing a parent `order_id`.
-
----
+The cleaned tables follow a star schema saved in `data/clean/` and loaded into SQLite (`sql/schema.sql`), alongside an Oracle SQL version (`sql/oracle_schema.sql`):
+- Fact tables: `fact_orders` (`order_id` PK) and `fact_returns` (`return_id` PK, linked to `fact_orders.order_id`).
+- Dimension tables: `dim_date` (`date_key` PK), `dim_customers` (`customer_id` PK), `dim_products` (`product_id` PK), and `dim_reason` (`reason_id` PK).
+- Audit table: `orphan_returns` holds the 12 return rows that had no matching `order_id`.
 
 ## 5. Implementation
-1. **Python Pipeline:** `scripts/generate_data.py` creates reproducible raw CSVs (`seed = 42`), `scripts/clean_data.py` applies all cleaning rules and writes `data_quality_log.csv`, `scripts/load_and_query.py` builds `data/returns_analysis.db` and exports 7 SQL query CSVs, and `scripts/analyze.py` writes `reports/kpis.json` plus 4 PNG charts (`monthly_trend.png`, `by_region.png`, `by_category.png`, `problem_area.png`).
-2. **SQL Analytics:** `sql/queries.sql` (and `sql/oracle_queries.sql`) uses `JOIN`, `GROUP BY`, `CASE` risk bands and discount buckets, and a `LAG` window function for month-over-month refund comparisons.
-3. **Interactive & BI Deliverables:** `notebooks/returns_analysis.ipynb` documents the analysis with code and outputs; `app/streamlit_app.py` provides 4 KPI tiles, 3 charts, and 4 sidebar filters; `docs/powerbi_guide.md` and `docs/excel_guide.md` specify Power BI DAX/report pages and Excel Power Query/PivotTable workflows.
-
----
+1. Python scripts: `scripts/generate_data.py` builds repeatable raw CSVs (`seed = 42`), `scripts/clean_data.py` cleans the data and writes `data_quality_log.csv`, `scripts/load_and_query.py` creates `data/returns_analysis.db` and exports 7 query CSVs, and `scripts/analyze.py` writes `reports/kpis.json` plus 4 PNG charts (`monthly_trend.png`, `by_region.png`, `by_category.png`, `problem_area.png`).
+2. SQL analytics: `sql/queries.sql` and `sql/oracle_queries.sql` use `JOIN`, `GROUP BY`, `CASE` tiers, and a `LAG` window function for month-over-month refund comparisons.
+3. Notebook and dashboards: `notebooks/returns_analysis.ipynb` walks through the analysis step by step, `app/streamlit_app.py` provides 4 KPI tiles, 3 charts, and 4 sidebar filters, and `docs/powerbi_guide.md` plus `docs/excel_guide.md` cover the Power BI and Excel builds.
 
 ## 6. Results
 
@@ -111,28 +99,24 @@ The cleaned tables follow a star schema stored in `data/clean/` and loaded into 
 | P012 | Floral Summer Dress | Apparel | 86 | 30 | 34.88% | 59,153.10 |
 | P018 | Canvas Everyday Sneakers | Footwear | 102 | 34 | 33.33% | 51,487.80 |
 
-### Discount Band & Return-Type Audit
+### Discount Band and Return-Type Audit
 | Segment / Category | Count | Units | Total Refund (INR) | Return / Refund Metric |
 |---|---:|---:|---:|---|
-| High Discount (`15%+`) | 592 orders | — | 354,573.90 | 26.86% order return rate (25.04% refund rate) |
-| Low Discount (`1%–10%`) | 866 orders | — | 445,744.95 | 17.67% order return rate (18.22% refund rate) |
-| No Discount (`0%`) | 942 orders | — | 571,622.60 | 21.44% order return rate (20.84% refund rate) |
+| High Discount (`15%+`) | 592 orders | - | 354,573.90 | 26.86% order return rate (25.04% refund rate) |
+| Low Discount (`1%-10%`) | 866 orders | - | 445,744.95 | 17.67% order return rate (18.22% refund rate) |
+| No Discount (`0%`) | 942 orders | - | 571,622.60 | 21.44% order return rate (20.84% refund rate) |
 | Full Returns | 431 events | 660 | 1,129,553.95 | Matched single/complete return events |
 | Partial Returns | 107 events | 126 | 242,387.50 | Partial quantity returned from multi-unit orders |
 | Repeated-Return Orders | 24 orders | 52 | 92,070.70 | Orders with more than one return event |
-| Orphan Returns | 12 rows | 12 | 17,293.09 | Quarantined in `orphan_returns.csv` |
-
----
+| Orphan Returns | 12 rows | 12 | 17,293.09 | Saved in `orphan_returns.csv` |
 
 ## 7. Insights and Recommendations
-1. **Fix Sizing Guidance in Apparel and Footwear:** `Wrong Size` caused **130** returns and **INR 368,180.90** in refunds (**26.84%** of all refund value), driving **Apparel** (**28.94%**) and **Footwear** (**24.15%**) return rates far above **Accessories** (**10.66%**). Adding detailed garment measurements and customer fit feedback on `Tailored Formal Blazer` (**39.51%**) and `Slim Fit Cotton Shirt` (**37.50%**) directly targets the largest refund leak.
-2. **Improve Packaging and West-Region Courier Controls:** `Damaged in Transit` accounted for **80** returns and **INR 224,108.00** (**16.34%**), hitting fragile items such as `Ceramic Coffee Mug Set` (**37.36%** unit return rate). Reviewing courier handling in **West** (**INR 453,477.50** refunds; **24.26%** refund rate) and adding protective packaging can cut transit damage.
-3. **Adjust High-Discount Return Terms and Block Orphan Records at Intake:** Orders with **15%+** discounts showed a **26.86%** return rate (peaking in October at **25.18%** overall return rate and **INR 189,166.95** refunded), compared with **17.67%** for **1%–10%** discounts. Offering exchange-first incentives on steep-discount items and enforcing `order_id` validation at intake will prevent the **12** orphan returns (**INR 17,293.09**) seen in raw logs.
-
----
+1. Improve sizing guides for Apparel and Footwear. Wrong Size caused 130 returns and INR 368,180.90 in refunds (26.84% of all refund money), pushing Apparel (28.94%) and Footwear (24.15%) far above Accessories (10.66%). Adding clear garment measurements and fit notes on items like Tailored Formal Blazer (39.51%) and Slim Fit Cotton Shirt (37.50%) directly targets the biggest source of loss.
+2. Strengthen packaging and courier checks in West. Damaged in Transit accounted for 80 returns and INR 224,108.00 (16.34%), hitting fragile products such as Ceramic Coffee Mug Set (37.36% unit return rate). Reviewing courier handling in the West region (INR 453,477.50 refunds, 24.26% refund rate) and using better protective wrapping can cut transit damage.
+3. Adjust high-discount return rules and block orphan logs at intake. Orders with 15%+ discounts had a 26.86% return rate (peaking in October at 25.18% overall return rate and INR 189,166.95 refunded), compared to 17.67% for 1% to 10% discounts. Encouraging size exchanges instead of cash refunds on heavy-discount orders and checking `order_id` before logging a return will stop the 12 orphan returns (INR 17,293.09) seen in the raw data.
 
 ## 8. Testing
-Automated checks in `tests/test_pipeline.py` verified key integrity, missing fields, numeric bounds, cross-tool reconciliation, foreign-key matching, and edge-case coverage (`reports/test_results.csv`):
+Automated checks in `tests/test_pipeline.py` verified primary keys, missing values, numeric ranges, Python-vs-SQL totals, foreign keys, and special return cases (`reports/test_results.csv`):
 
 | Test ID | Check Description | Status | Result Details |
 |---|---|---|---|
@@ -143,21 +127,15 @@ Automated checks in `tests/test_pipeline.py` verified key integrity, missing fie
 | T05 | Every fact row has matching dimension and parent order rows | PASS | Unmatched FK references = 0 |
 | T06 | Orphan returns reported, partial returns and repeated returns covered | PASS | Orphans=12 (logged=12), Partial=107, RepeatedOrders=24 |
 
----
-
 ## 9. Limitations
-- The dataset is synthetically generated (`seed = 42`), so seasonal spikes and return probabilities reflect modeled retail behavior rather than a live merchant database.
-- Because the **12** orphan return rows have no matching `order_id`, they are excluded from category, region, and order-level return rate denominators and tracked separately in `orphan_returns.csv`.
-- Power BI (`.pbix`) and Excel workbook dashboards are documented as step-by-step build guides (`docs/powerbi_guide.md` and `docs/excel_guide.md`) because desktop GUI files are authored manually in Power BI Desktop and Microsoft Excel.
-
----
+- Because the dataset is synthetic (`seed = 42`), seasonal patterns and return rates reflect simulated store behavior rather than a live company database.
+- The 12 orphan return rows have no matching `order_id`, so they are kept out of category, region, and order-level return rate percentages and tracked separately in `orphan_returns.csv`.
+- Power BI (`.pbix`) and Excel workbook dashboards are written as step-by-step guides (`docs/powerbi_guide.md` and `docs/excel_guide.md`) since desktop `.pbix` and `.xlsx` layouts are built manually in their GUI apps.
 
 ## 10. Conclusion
-The pipeline successfully turns messy order and return CSVs into a reconciled star schema across Python, SQLite, and Oracle SQL views. Across **2,400** orders, **21.42%** experienced a return and **20.77%** of net sales (**INR 1,371,941.45**) was refunded, with `Wrong Size`, `Damaged in Transit`, **Apparel**, **West** region, and **15%+** discounted orders standing out as the main improvement targets. All **6** automated verification checks passed with exact Python-to-SQL reconciliation.
-
----
+The pipeline turns messy order and return CSV exports into a clean star schema across Python, SQLite, and Oracle SQL views. Across 2,400 orders, 21.42% had a return and 20.77% of net sales (INR 1,371,941.45) was refunded, with Wrong Size, Damaged in Transit, Apparel, the West region, and 15%+ discounted orders standing out as the main problem areas. All 6 automated tests passed with exact matching totals between Python and SQL.
 
 ## 11. References
-1. Project data dictionary and star-schema design (`docs/data_dictionary.md`, `docs/data_model.md`).
-2. SQLite and Oracle SQL documentation for `CHECK` constraints, `NVL`/`COALESCE`, and `LAG()` analytical window functions.
-3. Pandas, Matplotlib, and Streamlit official documentation.
+1. Project data dictionary and star-schema notes (`docs/data_dictionary.md`, `docs/data_model.md`).
+2. SQLite and Oracle SQL reference docs for `CHECK` constraints, `NVL`/`COALESCE`, and `LAG()`.
+3. Pandas, Matplotlib, and Streamlit documentation.
